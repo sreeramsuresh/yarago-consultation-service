@@ -99,10 +99,10 @@ public class OptometryExamination {
     private String pupillaryDistance; // Encrypted: PD in mm
 
     // Intraocular Pressure (IOP) - Encrypted
-    @Column(columnDefinition = "TEXT")
+    @Column(name = "right_eye_iop", columnDefinition = "TEXT")
     private String rightEyeIOP; // Encrypted: IOP reading in mmHg
 
-    @Column(columnDefinition = "TEXT")
+    @Column(name = "left_eye_iop", columnDefinition = "TEXT")
     private String leftEyeIOP; // Encrypted
 
     @Column(length = 50)
